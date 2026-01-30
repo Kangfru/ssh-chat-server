@@ -1,0 +1,16 @@
+# Build
+build/
+cmake-build-*/
+
+# SSH keys
+ssh_host_*_key
+ssh_host_*_key.pub
+
+# Chat history
+chat_history.txt
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
